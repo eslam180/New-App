@@ -3,13 +3,13 @@ import 'package:newsapp/components/card_catogry.dart';
 import 'package:newsapp/models/card_model.dart';
 
 final List<Cardmodel> data = [
-  Cardmodel(cardName: "Business", cardImage: "assets/business.avif"),
+  Cardmodel(cardName: "Business", cardImage: "assets/business.jpg"),
   Cardmodel(cardName: "Entertainment", cardImage: "assets/entertaiment.avif"),
   Cardmodel(cardName: "Health", cardImage: "assets/health.avif"),
   Cardmodel(cardName: "Technology", cardImage: "assets/technology.jpeg"),
-  Cardmodel(cardName: "Sports", cardImage: "assets/sports.avif"),
+  Cardmodel(cardName: "Sports", cardImage: "assets/sport.jpg"),
   Cardmodel(cardName: "Science", cardImage: "assets/science.avif"),
-  Cardmodel(cardName: "General", cardImage: "assets/general.avif"),
+ 
 ];
 
 class Listviewcard extends StatelessWidget {
@@ -18,7 +18,8 @@ class Listviewcard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return SizedBox(
-      height: 100,
+      height: 90,
+   
       child: ListView.builder(
         physics: BouncingScrollPhysics(),
         scrollDirection: Axis.horizontal,
